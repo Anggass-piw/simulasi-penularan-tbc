@@ -1,0 +1,9 @@
+# Parameter model SEIL tuberkulosis (satuan waktu: bulan)
+beta: 9.0           # laju kontak efektif per tahun
+sigma: 0.12         # progresi laten -> infeksius (per tahun)
+tau: 0.9            # penemuan & pengobatan kasus (per tahun)
+cure: 0.85          # proporsi sembuh setelah pengobatan
+reengage: 0.4       # keterlibatan kembali pasien putus obat (per tahun)
+mu_tb: 0.18         # kematian akibat TB (per tahun)
+rho: 0.3            # reduksi penularan pada pasien putus obat
+population: 270000000
